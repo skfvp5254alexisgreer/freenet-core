@@ -1679,9 +1679,9 @@ dependencies = [
 
 [[package]]
 name = "freenet-stdlib"
-version = "0.1.22"
+version = "0.1.30"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6efc8b4956becbe20ee6a437202b0ae2ee1fc2a8a02f8dfb60a427fdf5dcc665"
+checksum = "c6fd7881167213efdbaede489d3be370d8aca75a593b3fb010fae558746eebe6"
 dependencies = [
  "arbitrary",
  "bincode",
